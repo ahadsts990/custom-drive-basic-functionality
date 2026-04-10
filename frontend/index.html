@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Drive Clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="authSection">
+        <h2>Login / Signup</h2>
+
+        <input id="email" placeholder="Email" />
+        <input id="password" placeholder="Password" type="password" />
+
+        <button onclick="login()">Login</button>
+        <button onclick="signup()">Signup</button>
+    </div>
+
+    <div id="appSection" style="display:none;">
+        <h2>File Manager</h2>
+
+        <button onclick="logout()">Logout</button>
+
+        <br><br>
+
+        <input type="file" id="fileInput" />
+        <br>
+        <br>
+        <button onclick="goBack()">⬅ Back</button>
+        <button onclick="uploadFile()">Upload</button>
+        <button onclick="createFolder()">New Folder</button>
+
+        <div id="files"></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
